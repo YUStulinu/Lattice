@@ -249,3 +249,7 @@ checks a solver proof end to end (including the rejection case), and builds the 
 ## License
 
 MIT
+
+---
+
+[Commit history](https://github.com/YUStulinu/Lattice/commits/main/) · [Contributors](https://github.com/YUStulinu/Lattice/graphs/contributors)
